@@ -6,7 +6,7 @@ export async function getRecipes(): Promise<Recipe[]> {
     .from('recipes')
     .select(`
       *,
-      profiles (
+      profiles!recipes_user_id_fkey (
         id,
         username,
         full_name
@@ -26,7 +26,7 @@ export async function getRecipe(id: string): Promise<Recipe | null> {
     .from('recipes')
     .select(`
       *,
-      profiles (
+      profiles!recipes_user_id_fkey (
         id,
         username,
         full_name
@@ -60,7 +60,7 @@ export async function createRecipe(recipeData: CreateRecipeData): Promise<Recipe
     })
     .select(`
       *,
-      profiles (
+      profiles!recipes_user_id_fkey (
         id,
         username,
         full_name
@@ -89,7 +89,7 @@ export async function updateRecipe(id: string, recipeData: UpdateRecipeData): Pr
     .eq('user_id', user.id) // Ensure user can only update their own recipes
     .select(`
       *,
-      profiles (
+      profiles!recipes_user_id_fkey (
         id,
         username,
         full_name
@@ -127,7 +127,7 @@ export async function searchRecipes(query: string, category?: string): Promise<R
     .from('recipes')
     .select(`
       *,
-      profiles (
+      profiles!recipes_user_id_fkey (
         id,
         username,
         full_name
@@ -160,7 +160,7 @@ export async function getUserRecipes(userId: string): Promise<Recipe[]> {
     .from('recipes')
     .select(`
       *,
-      profiles (
+      profiles!recipes_user_id_fkey (
         id,
         username,
         full_name

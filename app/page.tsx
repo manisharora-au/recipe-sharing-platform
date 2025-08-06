@@ -42,7 +42,7 @@ export default function Home() {
             </div>
             <h3 className="text-xl font-semibold text-gray-900 mb-2">Discover Recipes</h3>
             <p className="text-gray-600">
-              Browse thousands of recipes from home cooks worldwide. Find your next favorite dish.
+              Browse recipes from home cooks worldwide. Find your next favorite dish.
             </p>
           </div>
           

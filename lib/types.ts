@@ -4,7 +4,7 @@ export interface Recipe {
   description?: string
   ingredients: string[]
   instructions: string
-  image_url?: string
+  image_url?: string  // Optional
   category?: string
   prep_time?: number
   cook_time?: number
