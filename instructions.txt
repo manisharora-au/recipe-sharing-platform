@@ -1,0 +1,6 @@
+/plan
+/cancel
+Supabase Project ID=fmvzsaowxfosmcywqbwg
+Supabase Publishable Key = sb_publishable_u0hQc6zhJSn01QklJKLuDA_E9zP9keT
+Secret Keys default
+sb_secret_LvM_OzamX9ADoqcPdF5yUw_bwYa8oiV
